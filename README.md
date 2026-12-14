@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="Automated Technical Documentation Platform: point it at a repository, get HLD, LLD and commented code back" /></p>
+
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
 ![Angular](https://img.shields.io/badge/Angular-21-red)
